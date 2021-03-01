@@ -1,0 +1,2 @@
+Welcome to the USDA-SR22-importer wiki!
+__Superscript and subscript is created the same way as other inline formats. To create superscript text, wrap your text in ^ (carats). To create subscript text, wrap your text in ~ (tildes).
